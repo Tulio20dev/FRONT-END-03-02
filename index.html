@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+ 
+
+</head>
+   <style>
+        body {
+            background-color:rgb(121, 106, 136) ;
+        }
+        h1{
+            color: black;
+            text-align: center;
+        }
+        h4{
+            color: black;
+            text-align: center;
+        }
+        label{
+            border: 1px;
+            border-radius: 5px;
+        }
+    </style>
+<body>
+    <h1 >LOJA PROZ</h1 >
+    <h4>Cadastrar produtos</h4>
+<div>
+    <label for="id" >ID:</label>
+    <input type="number" name="id" id="ID" placeholder="ID"  >
+
+    <label for="produtos">Produtos:</label>
+    <input type="text" name="produtos" id="produtos"  placeholder="PRODUTOS">
+
+    <label for="preço">PREÇO:</label>
+    <input type="number" name="preço" id="preço"  placeholder="preço">
+
+    <label for="descrição">descrição:</label>
+    <input type="text" name="descrição" id="descrição" placeholder="descrição" >
+
+    <label for="imagem">imagem:</label>
+    <button>escolher arquivo</button>nenhum arquivo escolhido
+
+    <label for="categoria">Categoria:</label>
+    <select name="categoria" id="categoria"> 
+        <option value="Selecione a categoria">Selecione a categoria</option>
+        <option value="eletronicos">eletronicos</option>
+        <option value="vassoura">vassoura</option>
+        </select>
+    
+    <button id="cadastrar">cadastrar</button>
+
+</div>
+     
+</body>
+</html>
